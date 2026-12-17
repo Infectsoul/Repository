@@ -2402,6 +2402,18 @@
         },
         "409": {
             "name": "Cozy Rag"
+        },
+        "410": {
+            "name": "Night",
+            "cheese": 50000,
+            "fraise": 0,
+            "collector": false
+        },
+        "411": {
+            "name": "Rudolph",
+            "cheese": 6500,
+            "fraise": 450,
+            "collector": true
         }
     },
     "Color": {
@@ -21808,6 +21820,18 @@
             "cheese": 700,
             "fraise": 70,
             "collector": true
+        },
+        "178": {
+            "name": "Tiny Christmas",
+            "cheese": 500,
+            "fraise": 50,
+            "collector": true
+        },
+        "179": {
+            "name": "Elf",
+            "cheese": 850,
+            "fraise": 85,
+            "collector": true
         }
     },
     "Eyes": {
@@ -25136,6 +25160,12 @@
             "name": "Snowflake Necklace",
             "cheese": 1000001,
             "fraise": 0,
+            "collector": true
+        },
+        "138": {
+            "name": "Christmas Cape",
+            "cheese": 750,
+            "fraise": 75,
             "collector": true
         }
     },
